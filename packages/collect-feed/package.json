@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@regmark/core": "workspace:*",
-    "fast-xml-parser": "^5.2.5"
+    "fast-xml-parser": "^5.12.1"
   },
   "private": true
 }
